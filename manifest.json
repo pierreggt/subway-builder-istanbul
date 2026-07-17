@@ -1,0 +1,9 @@
+{
+    "id": "com.pierreggt.istanbul",
+    "name": "Istanbul",
+    "description": "Map of the Istanbul metropolitan area, from Istanbul Airport to Gebze, spanning both continents. 1.04M OSM buildings, TUIK population data, two airports, five universities, simulated traffic.",
+    "version": "1.0.0",
+    "author": { "name": "pierreggt" },
+    "main": "index.js",
+    "dependencies": { "subway-builder": ">=1.0.0" }
+}

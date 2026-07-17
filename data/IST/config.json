@@ -1,0 +1,21 @@
+{
+    "code": "IST",
+    "name": "Istanbul",
+    "bbox": [
+        28.3,
+        40.7,
+        29.65,
+        41.3
+    ],
+    "description": "Map of the Istanbul metropolitan area, from Istanbul Airport to Gebze, spanning both continents.",
+    "population": 8148850,
+    "initialViewState": {
+        "latitude": 41.0082,
+        "longitude": 28.9784,
+        "zoom": 12,
+        "bearing": 0
+    },
+    "creator": "pierreggt",
+    "version": "1.0.0",
+    "country": "TR"
+}
